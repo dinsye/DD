@@ -1,6 +1,6 @@
 {
-  "version": 1796231222,
-  "updated_at": "2026-12-02T20:07:02",
+  "version": 1796231252,
+  "updated_at": "2026-12-02T20:07:32",
   "donors": [
     {
       "name": "точно не даблкул",
@@ -43,8 +43,13 @@
     },
     {
       "name": "GetzioNotts",
-      "points": 33,
-      "prizes": []
+      "points": 32,
+      "prizes": [
+        {
+          "name": "10 меме коинов",
+          "date": "2026-12-02"
+        }
+      ]
     },
     {
       "name": "Lilit_Asami",
