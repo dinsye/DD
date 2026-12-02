@@ -1,10 +1,10 @@
 {
-  "version": 1796231252,
-  "updated_at": "2026-12-02T20:07:32",
+  "version": 1796231260,
+  "updated_at": "2026-12-02T20:07:40",
   "donors": [
     {
       "name": "точно не даблкул",
-      "points": 208,
+      "points": 252,
       "prizes": [
         {
           "name": "Каракуля",
@@ -42,19 +42,31 @@
       "prizes": []
     },
     {
+      "name": "Lilit_Asami",
+      "points": 30,
+      "prizes": []
+    },
+    {
       "name": "GetzioNotts",
-      "points": 32,
+      "points": 29,
       "prizes": [
+        {
+          "name": "10 меме коинов",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "10 меме коинов",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "10 меме коинов",
+          "date": "2026-12-02"
+        },
         {
           "name": "10 меме коинов",
           "date": "2026-12-02"
         }
       ]
-    },
-    {
-      "name": "Lilit_Asami",
-      "points": 30,
-      "prizes": []
     },
     {
       "name": "ValleyFoxy",
@@ -73,6 +85,11 @@
     {
       "name": "KawaiiBarbos",
       "points": 10,
+      "prizes": []
+    },
+    {
+      "name": "сумасшеДиnsye",
+      "points": 5,
       "prizes": []
     },
     {
