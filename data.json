@@ -1,6 +1,6 @@
 {
-  "version": 1797955682,
-  "updated_at": "2026-12-22T19:08:02",
+  "version": 1797955690,
+  "updated_at": "2026-12-22T19:08:10",
   "donors": [
     {
       "name": "точно не даблкул",
@@ -38,7 +38,7 @@
     },
     {
       "name": "nscr",
-      "points": 175,
+      "points": 200,
       "prizes": []
     },
     {
@@ -107,11 +107,6 @@
       ]
     },
     {
-      "name": "Тортиковый инвестор",
-      "points": 20,
-      "prizes": []
-    },
-    {
       "name": "KawaiiBarbos",
       "points": 10,
       "prizes": []
@@ -128,11 +123,6 @@
     },
     {
       "name": "Единорошк",
-      "points": 5,
-      "prizes": []
-    },
-    {
-      "name": "сумасшеДиnsye",
       "points": 5,
       "prizes": []
     },
@@ -154,6 +144,16 @@
     {
       "name": "Ksonik",
       "points": 1,
+      "prizes": []
+    },
+    {
+      "name": "сумасшеДиnsye",
+      "points": 0,
+      "prizes": []
+    },
+    {
+      "name": "Тортиковый инвестор",
+      "points": 0,
       "prizes": []
     }
   ],
